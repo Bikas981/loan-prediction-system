@@ -1,0 +1,3 @@
+@echo off
+echo Starting Loan Prediction Application...
+C:\Users\Bikas\AppData\Local\Programs\Python\Python310\python.exe -m streamlit run streamlit_app.py
